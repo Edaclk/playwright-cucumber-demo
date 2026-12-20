@@ -1,6 +1,6 @@
 # Playwright + Cucumber BDD Test Automation Demo
 
-![Tests](https://github.com/<your-github-username>/playwright-cucumber-demo/actions/workflows/tests.yml/badge.svg)
+![Tests](https://github.com/Edaclk/playwright-cucumber-demo/actions/workflows/tests.yml/badge.svg)
 
 An end-to-end test automation framework built with **Playwright**, **TypeScript** and **Cucumber (Gherkin / BDD)**.
 It covers both **UI tests** on a demo web shop and **REST API tests** on a demo booking service, with
@@ -51,7 +51,7 @@ cucumber.js                   Cucumber configuration and reporters
 
 ## Getting started
 
-Requirements: Node.js 20+ (and Java, only for opening the Allure report locally).
+Requirements: Node.js 22+ (and Java, only for opening the Allure report locally).
 
 ```bash
 npm install
