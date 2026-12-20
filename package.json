@@ -1,0 +1,34 @@
+{
+  "name": "playwright-cucumber-demo",
+  "version": "1.0.0",
+  "description": "BDD test automation demo with Playwright, TypeScript and Cucumber (UI + API)",
+  "private": true,
+  "scripts": {
+    "test": "cucumber-js",
+    "test:ui": "cucumber-js --tags @ui",
+    "test:api": "cucumber-js --tags @api",
+    "test:smoke": "cucumber-js --tags @smoke",
+    "test:e2e": "cucumber-js --tags @e2e",
+    "dry-run": "cucumber-js --dry-run",
+    "typecheck": "tsc --noEmit",
+    "report": "allure generate allure-results --clean -o allure-report && allure open allure-report"
+  },
+  "keywords": [
+    "playwright",
+    "cucumber",
+    "bdd",
+    "typescript",
+    "test-automation",
+    "qa"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "@cucumber/cucumber": "^13.3.0",
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12",
+    "allure-commandline": "^2.46.2",
+    "allure-cucumberjs": "^3.16.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
